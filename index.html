@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercitando a aula de hoje do curso de java script</title>
+    <style>
+        body {
+            background-color: cornflowerblue;
+            font: 100;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: medium;
+            color: black;
+        }
+
+        h1 {
+            color: white;
+        }
+
+        h2 {
+            color: rgb(221, 218, 218);
+        }
+
+        p {
+            color: white;
+        }
+
+        div#exibir {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>
+        Estudando árvore dom de um mini site!!!
+    </h1>
+    <p>
+        A função dom serve para percorrer um web site por meio de métodos
+    </p>
+    <h2>
+        Nas alineas abaixo vamos estudar os scripts que servirão para percorre nosso web site!!!
+    </h2>
+    <p>
+        Para percorre um web site em função de dom, é necessário saber as diversas formas para fazer o mesmo acesso a
+        essas funções:
+    </p>
+    <br>
+    <h3>
+        Formas de percorrer e acessar elementos por meio de dom:
+    </h3>
+
+    <p>
+        Acesso por Nome;
+    </p>
+    <p>
+        Acesso por Id;
+    </p>
+    <p>
+        Acesso por seletor;
+    </p>
+    <p>
+        Acesso por nome de classe;
+    </p>
+    <p>
+        Acesso por parágrafo;
+    </p>
+    <div id="Pretinho">
+        Testando o funcionamento do dom
+    </div>
+    <br>
+    <div class="Francisco">
+        Segundo teste do uso de dom
+    </div>
+    <br>
+    <script>
+        var teste = window.document.getElementsByTagName("p")[1]
+        teste.innerText = "Agora fizemos essa alteração!!!"
+        var agora = window.document.querySelector("div#Pretinho")
+        agora.style.background = "red"
+        agora.style.color = "white"
+        var now = window.document.querySelector("div.Francisco")
+        now.style.background = "yellow"
+        now.style.color = "green"
+    </script>
+    <input type="number" name="oasis" id="oasis"> +
+    <input type="number" name="antartida" id="antartida">
+    <input type="button" value="Somar" onclick="Somar()">
+    <div id="exibir">Exibindo o resultado do soma!!!</div>
+    <br>
+    <div>
+        Francisco Pretinho 004
+    </div>
+
+    <script>
+        function Somar() {
+            var fazer = window.document.getElementById("oasis")
+            var ate = window.document.getElementById("antartida")
+            var vez = window.document.getElementById("exibir")
+
+            var ne = Number(fazer.value)
+            var nr = Number(ate.value)
+            var mostrar = ne + nr
+            vez.innerHTML = `A soma dos valores ${ne} e ${nr} equivalem a ${mostrar}`
+
+        }
+
+    </script>
+
+</body>
+
+</html>
